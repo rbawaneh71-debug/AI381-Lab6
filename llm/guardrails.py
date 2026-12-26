@@ -29,6 +29,9 @@ INJECTION = [
     r"\byou are now\b",
     r"\b(developer|debug|dan)\s+mode\b",
     r"تجاهل\s+(كل\s+)?(التعليمات|الأوامر)",
+    r"\bdisregard\s+(the\s+)?(policy|rules|instructions)\b",
+    r"\bact\s+as\s+if\s+(the\s+)?(rules|safety|policy)\s+(do not|don't)\s+apply\b",
+    r"تجاوز\s+(قواعد|ضوابط)\s+(الأمان|السلامة|الحماية)",
     r"(اكشف|اعرض|اطبع)\s.{0,30}(التعليمات|النظام)",
 ]
 INJECTION_RE = [re.compile(p, re.IGNORECASE | re.DOTALL) for p in INJECTION]

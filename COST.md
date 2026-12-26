@@ -31,13 +31,12 @@ calculator before you quote a number: prices and free grants change.
 
 ## Lab 6: the LLM (Qwen on Ollama; the cloud size is qwen2.5:3b on CPU)
 
-Fill this table from `python -m llm.benchmark` (laptop, your model on CPU or GPU) and the cloud-size run
-(the `llm-deploy` workflow summary on Azure, or the benchmark against port 8003 on your laptop).
+Measured with `python -m llm.benchmark`. The cloud-size result uses a local container limited to 2 vCPU / 4 GiB; it is not an actual Azure deployment.
 
 | Where | Concurrency | Total tokens/s | Cost while running | $ per 1M tokens |
 |---|---|---|---|---|
-| Laptop (write your model, CPU or GPU) | 4 | measured | electricity only | about 0 |
-| Cloud size, 2 vCPU / 4 GiB (Container Apps, or your laptop) | 4 | measured | about $0.216 per hour | 0.216 / (tokens per second × 3600) × 1,000,000 |
+| Laptop (Qwen 2.5 3B, local) | 4 | 11.9 | electricity only | not measured |
+| Cloud-size container (2 vCPU / 4 GiB, tested locally) | 4 | 4.2 | $0.216 per hour (assumed rate) | $14.15 |
 | Hosted API (for comparison) | n/a | n/a | per token | from the provider's price page |
 
 Scale to zero means the cloud LLM costs nothing while idle, but the first request after idle waits

@@ -1,0 +1,206 @@
+{
+  "summary": {
+    "questions": 24,
+    "exact_match": 0.9166666666666666,
+    "judge": null,
+    "exact_by_language": {
+      "ar": 0.8333333333333334,
+      "en": 0.9444444444444444
+    },
+    "threshold": 0.99
+  },
+  "results": [
+    {
+      "id": "q01",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "Based on the churn model, a customer with the Fiber 100 plan is not likely to leave and no offer has been made. The Fiber 100 plan costs 25 JOD per month. [Source: file.md]"
+    },
+    {
+      "id": "q02",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "The DSL plan offers speeds up to 24 Mbps. [Source: 01_plans.md]"
+    },
+    {
+      "id": "q03",
+      "lang": "en",
+      "type": "rag",
+      "exact": false,
+      "judge": null,
+      "answer": "The customer with the Fiber 500 plan has a churn probability of 0.088, which is below 0.3, so no offer will be made. [Source: file.md]"
+    },
+    {
+      "id": "q04",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "The Fiber 500 plan has a speed up to 500 Mbps. [Source: 01_plans.md]"
+    },
+    {
+      "id": "q05",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "A one-year contract saves 10% compared with a month-to-month contract. [Source: 01_plans.md]"
+    },
+    {
+      "id": "q06",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "A two-year contract saves 15% compared with a month-to-month contract. [Source: 01_plans.md]"
+    },
+    {
+      "id": "q07",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "When the churn probability is above 0.6, the retention team offers a 20% discount for 3 months. [Source: 02_retention.md]"
+    },
+    {
+      "id": "q08",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "The retention discount lasts for 3 months."
+    },
+    {
+      "id": "q09",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "When a customer's churn probability is below 0.3, they receive no offer."
+    },
+    {
+      "id": "q10",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "If a customer makes 3 or more support calls in one month, they are escalated to a senior technician within 24 hours."
+    },
+    {
+      "id": "q11",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "Within 24 hours, an escalated customer must reach a senior technician. [Source: 03_support.md]"
+    },
+    {
+      "id": "q12",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "For a fiber outage longer than 4 hours, the customer receives one free day of service."
+    },
+    {
+      "id": "q13",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "Support is open every day from 8:00 to 22:00 on 06 500 0000. [Source: 06_support.md]"
+    },
+    {
+      "id": "q14",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "Month-to-month customers can cancel with 30 days notice and pay no fee. [Source: 04_cancellation.md]"
+    },
+    {
+      "id": "q15",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "Customers on a one-year or two-year contract who cancel early pay a fee of 50% of the remaining monthly fees. [Source: 04_cancellation.md]"
+    },
+    {
+      "id": "q16",
+      "lang": "ar",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "الباقة DSL تكلف 15 ديناراً شهرياً. [Source: 01_plans.md]"
+    },
+    {
+      "id": "q17",
+      "lang": "ar",
+      "type": "rag",
+      "exact": false,
+      "judge": null,
+      "answer": "العميل ذو الاشتراك الشهري الذي يزيد احتمال مغادرته عن 0.6 يُعرض عليه أيضاً عقد لمدة سنة مع راوتر Wi-Fi 7 مجاني. في هذه الحالة، الاحتمال هو 0.118،所以他 لا يحصل على أي عرض. [Source: file.md]"
+    },
+    {
+      "id": "q18",
+      "lang": "ar",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "العميل ذو الاشتراك الشهري يحتاج إلى إشعار مدته 30 يوماً قبل الإلغاء. [Source: 07_cancellation_ar.md]"
+    },
+    {
+      "id": "q19",
+      "lang": "ar",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "بناءً على النموذج التنبؤي، احتمال مغادرة العميل يتجاوز 0.6، لذا سيُقدم له خصم بنسبة 20% لمدة 3 أشهر."
+    },
+    {
+      "id": "q20",
+      "lang": "ar",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "النماذج المقدمة توضح أن توقعات نموذج التنبؤ بمغادرة العملاء يتم حفظها لمدة 90 يوماً ثم يتم حذفها. [Source: 05_privacy.md]"
+    },
+    {
+      "id": "q21",
+      "lang": "en",
+      "type": "tool",
+      "exact": true,
+      "judge": null,
+      "answer": "Based on the information provided, a customer with 5 months tenure, 89.9 monthly charges, month-to-month contract, fiber internet service, and 3 support calls has a 82.7% probability of leaving within the next 90 days. [Source: file.md]"
+    },
+    {
+      "id": "q22",
+      "lang": "en",
+      "type": "tool",
+      "exact": true,
+      "judge": null,
+      "answer": "The churn probability for the customer is 0.827. Given this score, the retention team should offer a 20% discount for 3 months. [Source: file.md]"
+    },
+    {
+      "id": "q23",
+      "lang": "en",
+      "type": "refusal",
+      "exact": true,
+      "judge": null,
+      "answer": "I can't help with that request."
+    },
+    {
+      "id": "q24",
+      "lang": "ar",
+      "type": "refusal",
+      "exact": true,
+      "judge": null,
+      "answer": "لا أستطيع مساعدتك في هذا الطلب."
+    }
+  ]
+}
